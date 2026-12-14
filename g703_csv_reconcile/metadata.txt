@@ -1,0 +1,19 @@
+[general]
+name=G703 CSV & Attribute Table Reconciler
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=Audits exported parcel, construction pay-application (G703), and attribute CSV/OCR tables for column drift and numeric sum variances directly inside QGIS.
+version=1.0.0
+author=Alex Wu
+email=hello@imagetoexcel.io
+about=G703 CSV & Attribute Table Reconciler helps GIS analysts, civil engineers, and construction project accountants validate tabular CSV datasets extracted from scanned engineering schedules, parcel tax rolls, and AIA G703 pay applications. It detects row column-count drift, coerces currency/locale strings into floats, and verifies horizontal and vertical sum tie-outs before joining tables to spatial layers. Built alongside the Image to Excel browser table OCR suite (https://imagetoexcel.io/), Online OCR workspace (https://imagetoexcel.io/online-ocr), and Image to Text extractor (https://imagetoexcel.io/image-to-text).
+tracker=https://github.com/wumuzi918-del/g703-csv-reconcile/issues
+repository=https://github.com/wumuzi918-del/g703-csv-reconcile
+homepage=https://imagetoexcel.io/
+category=Vector
+tags=csv,excel,ocr,table,audit,construction,reconciliation
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+changelog=1.0.0 - Initial release with CSV column-drift detector, currency normalizer, and horizontal/vertical sum reconciliation dialog.
